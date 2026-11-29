@@ -1,0 +1,293 @@
+{
+  "title": "Prenotazione delle sale riunioni",
+  "description": "Gestione delle richieste e consultazione del calendario settimanale delle sale dell’ufficio comunale immaginario di Lumo.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "calendario-settimanale",
+      "title": "Calendario settimanale",
+      "description": "Prenotazioni e disponibilità delle sale nei prossimi giorni.",
+      "metrics": [
+        {
+          "label": "Prenotazioni",
+          "value": "12"
+        },
+        {
+          "label": "Sale disponibili oggi",
+          "value": "3"
+        },
+        {
+          "label": "In attesa",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Oggetto",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "15/04/2025",
+          "09:00",
+          "Sala Vela",
+          "Ufficio Nubi",
+          "Pianificazione servizi",
+          "Confermata"
+        ],
+        [
+          "15/04/2025",
+          "11:00",
+          "Sala Lumo",
+          "Ufficio Brina",
+          "Riunione operativa",
+          "Confermata"
+        ],
+        [
+          "15/04/2025",
+          "14:00",
+          "Sala Vela",
+          "Ufficio Rugiada",
+          "Verifica attività",
+          "In attesa"
+        ],
+        [
+          "16/04/2025",
+          "09:30",
+          "Sala Quarzo",
+          "Ufficio Nubi",
+          "Coordinamento interno",
+          "Confermata"
+        ],
+        [
+          "16/04/2025",
+          "13:00",
+          "Sala Lumo",
+          "Ufficio Brina",
+          "Revisione procedure",
+          "Annullata"
+        ],
+        [
+          "17/04/2025",
+          "10:00",
+          "Sala Vela",
+          "Ufficio Loto",
+          "Incontro di lavoro",
+          "Confermata"
+        ],
+        [
+          "17/04/2025",
+          "15:00",
+          "Sala Quarzo",
+          "Ufficio Rugiada",
+          "Aggiornamento progetto",
+          "In attesa"
+        ],
+        [
+          "18/04/2025",
+          "09:00",
+          "Sala Lumo",
+          "Ufficio Nubi",
+          "Pianificazione turni",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Oggetto",
+        "Stato"
+      ]
+    },
+    {
+      "id": "elenco-sale",
+      "title": "Elenco sale",
+      "description": "Capienza e dotazioni degli spazi disponibili per le riunioni.",
+      "metrics": [
+        {
+          "label": "Sale attive",
+          "value": "4"
+        },
+        {
+          "label": "Posti complessivi",
+          "value": "48"
+        }
+      ],
+      "columns": [
+        "Sala",
+        "Capienza",
+        "Dotazioni",
+        "Accessibilità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Sala Lumo",
+          "12",
+          "Schermo, tavolo",
+          "Accessibile",
+          "Disponibile"
+        ],
+        [
+          "Sala Vela",
+          "10",
+          "Lavagna, schermo",
+          "Accessibile",
+          "Disponibile"
+        ],
+        [
+          "Sala Quarzo",
+          "16",
+          "Schermo, videoproiettore",
+          "Accessibile",
+          "Disponibile"
+        ],
+        [
+          "Sala Brina",
+          "10",
+          "Tavolo modulare",
+          "Accessibile",
+          "Manutenzione"
+        ],
+        [
+          "Sala Loto",
+          "8",
+          "Lavagna",
+          "Accessibile",
+          "Disponibile"
+        ],
+        [
+          "Sala Ambra",
+          "14",
+          "Schermo, tavolo",
+          "Accessibile",
+          "Disponibile"
+        ],
+        [
+          "Sala Nube",
+          "6",
+          "Tavolo",
+          "Accessibile",
+          "Disponibile"
+        ],
+        [
+          "Sala Riva",
+          "12",
+          "Lavagna, schermo",
+          "Accessibile",
+          "Disponibile"
+        ]
+      ],
+      "form": [
+        "Sala",
+        "Capienza",
+        "Dotazioni",
+        "Accessibilità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "richieste-prenotazione",
+      "title": "Richieste di prenotazione",
+      "description": "Consultazione delle richieste recenti e del relativo esito.",
+      "metrics": [
+        {
+          "label": "Richieste recenti",
+          "value": "8"
+        },
+        {
+          "label": "Da valutare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Oggetto",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "15/04/2025",
+          "14:00",
+          "Sala Vela",
+          "Ufficio Rugiada",
+          "Verifica attività",
+          "In attesa"
+        ],
+        [
+          "16/04/2025",
+          "09:30",
+          "Sala Quarzo",
+          "Ufficio Nubi",
+          "Coordinamento interno",
+          "Confermata"
+        ],
+        [
+          "16/04/2025",
+          "13:00",
+          "Sala Lumo",
+          "Ufficio Brina",
+          "Revisione procedure",
+          "Annullata"
+        ],
+        [
+          "17/04/2025",
+          "10:00",
+          "Sala Vela",
+          "Ufficio Loto",
+          "Incontro di lavoro",
+          "Confermata"
+        ],
+        [
+          "17/04/2025",
+          "15:00",
+          "Sala Quarzo",
+          "Ufficio Rugiada",
+          "Aggiornamento progetto",
+          "In attesa"
+        ],
+        [
+          "18/04/2025",
+          "09:00",
+          "Sala Lumo",
+          "Ufficio Nubi",
+          "Pianificazione turni",
+          "Confermata"
+        ],
+        [
+          "18/04/2025",
+          "11:00",
+          "Sala Brina",
+          "Ufficio Loto",
+          "Confronto attività",
+          "Confermata"
+        ],
+        [
+          "21/04/2025",
+          "10:30",
+          "Sala Vela",
+          "Ufficio Brina",
+          "Riunione di coordinamento",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Oggetto",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
